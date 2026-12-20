@@ -41,6 +41,10 @@ También incluye:
 - `full-md/`: cada libro concatenado en **un solo Markdown**, para exportar a PDF desde Obsidian.
 - `pdf/`: los cuatro libros y el compendio, ya maquetados con portada e índice.
 
+Plan de estudio:
+
+- `efip-1/06_Plan_31_Dias/`: roadmap de 31 días × 2,5 h (`ROADMAP_31_DIAS.md`), videos por tema EN/ES (`VIDEOS_POR_TEMA.md`), registro de errores y plantilla Feynman. Ver [`efip-1/06_Plan_31_Dias/README.md`](efip-1/06_Plan_31_Dias/README.md).
+
 ## Estructura
 
 ```
