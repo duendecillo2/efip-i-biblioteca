@@ -78,6 +78,6 @@ Material completo para preparar el **Examen Final Integrador Presencial (EFIP I)
 
 ## Sobre este repositorio
 
-- Se versionan en GitHub: este `README.md`, `00_Plan_31_Dias/`, `01_Biblioteca/`, `02_Material_Oficial/` y `06_Practica_Java/` (código fuente).
-- Quedan **solo en local** (por tamaño, están en `.gitignore`): `03_Canon_Siglo21/`, `04_Ejercicios/`, `05_Contingencia_SO/` y `99_Archivo_Local/`. Igual se usan desde el plan con sus rutas normales.
+- Se versionan en GitHub: este `README.md`, `00_Plan_31_Dias/`, `01_Biblioteca/`, `02_Material_Oficial/`, `06_Practica_Java/` (código fuente) y la **selección curada de `04_Ejercicios/`** que usa el roadmap (Análisis y Diseño: UP Parcial 2, finales, UTN Material 2025, finales resueltos, prácticas UNLP; Programación: UP Laboratorio I 01–08, finales UTN de algoritmos; Base de Datos: UP Bases de Datos, UTN normalización y SQL, PL/SQL 02–05; Comunicaciones: UP Introducción a las Comunicaciones).
+- Quedan **solo en local** (por tamaño, están en `.gitignore`): `03_Canon_Siglo21/`, `05_Contingencia_SO/`, `99_Archivo_Local/` y el resto de `04_Ejercicios/` no incluido en la selección. Igual se usan desde el plan con sus rutas normales.
 - El proyecto de libros original sigue disponible como biblioteca en [`01_Biblioteca/`](01_Biblioteca/README.md).

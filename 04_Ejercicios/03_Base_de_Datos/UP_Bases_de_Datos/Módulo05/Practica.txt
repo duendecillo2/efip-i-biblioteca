@@ -1,0 +1,148 @@
+Contenido de la actividad
+
+a) Justificá por qué la siguiente estructura de datos no está en 1FN:
+
+ 
+
+   *NroSocio
+
+       NombreSocio
+
+       ApellidoSocio
+
+       FechaNacimiento
+
+       NroPrestamo
+
+        FechaPrestamo
+
+
+
+b) Dado el esquema de relación R (A,B,C,D) cuya clave primaria es AB:
+
+Listar las dependencias funcionales suponiendo que R está en 1FN pero no en 2FN.
+Listar las dependencias funcionales suponiendo que R está en 2FN pero no en 3FN.
+ 
+
+c) Normalizá a 3FN las siguientes estructuras de datos, dejando expresadas las etapas intermedias del proceso de normalización.
+
+
+
+1. Pedidos 
+
+Cada pedido corresponde a un solo cliente.
+
+Cada pedido puede contener varios artículos diferentes .
+
+Cada artículo puede ser pedido varias veces.
+
+El precio actual y stock depende sólo del artículo.
+
+El precio unitario y cantidad depende del artículo y el nro. de pedido.
+
+ 
+
+   Nro_Pedido  
+
+   Fecha_Pedido                                                       
+
+   Nro_Cliente
+
+   Nombre_Cliente
+
+   Nro_Artículo
+
+   Descripción_Artículo
+
+   Precio_Unitario
+
+   Precio_Actual
+
+   Cantidad
+
+   stock
+
+ 
+
+  2. Reparaciones de PC: 
+
+ Cada modelo de PC puede tener varias tareas planeadas.
+
+ Cada tarea en cada modelo puede requerir varios materiales diferentes.
+
+ 
+
+CodModelo
+
+   DescripcionModelo
+
+   TareaPlaneada
+
+   DescripcionTarea
+
+   DiasEstimadosDeTrabajo
+
+   CodMaterial
+
+   DescripMaterial
+
+   CantRequerida
+
+ 
+
+           CodModelo,TareaPlaneada à DiasEstimadosDeTrabajo 
+
+
+
+      CodModelo,TareaPlaneada,CodMaterialà CantRequerida
+
+
+
+3. Fábrica de artículos
+
+Cod_articulo                                      
+ NombreArticulo
+MarcaArticulo                         Cada artículo tiene una sola marca                                           
+NombreMarca
+Precio
+StockActualArt                                                                
+CodPieza                                                         Cada pieza puede estar en varios artículos
+NombrePieza                         La numeración de piezas es única
+CodPaisOrigenPieza                   Cada pieza tiene un solo país de origen
+NombrePais
+CantPiezasPorArtic
+ 
+
+4. Clínica odontológica
+
+El número de consulta es único e irrepetible. El paciente puede concurrir a varios consultorios. Cada consulta es realizada por un solo odontólogo y en un solo consultorio. Cada consulta tiene un único paciente, un único consultorio, un único odontólogo y un único diagnóstico.
+
+
+
+Nro_consulta
+
+Fecha_consulta
+
+Cod_odontologo_consulta
+
+Nombre_odontologo_consulta
+
+Diagnostico_consulta
+
+Cod_consultorio
+
+Direccion_consultorio
+
+Cod_paciente
+
+Nombre_paciente
+
+Fecha_Nacim
+
+Direccion_paciente
+
+Telefono_paciente
+
+
+
+Tenés tiempo para realizar esta actividad hasta el día martes 09 de abril de 2019, a las 20:00 hs.

@@ -1,0 +1,19 @@
+Id,Name,Shape Library,Page ID,Contained By,Group,Line Source,Line Destination,Source Arrow,Destination Arrow,Text Area 1,Text Area 2,Text Area 3,Text Area 4,Text Area 5,Text Area 6,Text Area 7,Text Area 8,Text Area 9,Text Area 10,Text Area 11
+1,Page,,,,,,,,,Database ER Diagram,,,,,,,,,,
+2,Entity,Entity Relationship,1,,,,,,,Socio,PK,ID_Socio,,Nombre,,,,,,
+3,Entity,Entity Relationship,1,,,,,,,Alquiler,"PK,FK",ID_Ejemplar,PK-FK,ID_Socio,,,,,,
+4,Entity,Entity Relationship,1,,,,,,,Ejemplar,PK,ID_Ejemplar,FK,ISBN_Libro,,Número,,,,
+5,Entity,Entity Relationship,1,,,,,,,Género,PK,ID_Género,,Género,,,,,,
+6,Entity,Entity Relationship,1,,,,,,,Libro,PK,ISBN,,Título,,Fecha Edición,FK,ID_Género,FK,Código_Editorial
+7,Entity,Entity Relationship,1,,,,,,,Publicación,FK,Nro_Autor,FK,ISBN_Libro,,,,,,
+8,Entity,Entity Relationship,1,,,,,,,Autor,PK,Nro_Autor,,Nombre,,Apellido,,Fecha Nacimiento,FK,ID_País
+9,Entity,Entity Relationship,1,,,,,,,Editorial,PK,Código,,Razón Social,,Contacto,,,,
+10,Entity,Entity Relationship,1,,,,,,,País,PK,ID_País,,País,,,,,,
+11,Line,,1,,,5,6,CFN ERD Exactly One Arrow,CFN ERD Zero Or More Arrow,,,,,,,,,,,
+12,Line,,1,,,9,6,CFN ERD Exactly One Arrow,CFN ERD Zero Or More Arrow,,,,,,,,,,,
+13,Line,,1,,,8,7,CFN ERD Exactly One Arrow,CFN ERD Zero Or More Arrow,,,,,,,,,,,
+14,Line,,1,,,6,7,CFN ERD Exactly One Arrow,CFN ERD Zero Or More Arrow,,,,,,,,,,,
+15,Line,,1,,,6,4,CFN ERD Exactly One Arrow,CFN ERD Zero Or More Arrow,,,,,,,,,,,
+16,Line,,1,,,4,3,CFN ERD Exactly One Arrow,CFN ERD Zero Or More Arrow,,,,,,,,,,,
+17,Line,,1,,,2,3,CFN ERD Exactly One Arrow,CFN ERD Zero Or More Arrow,,,,,,,,,,,
+18,Line,,1,,,10,8,CFN ERD Exactly One Arrow,CFN ERD Zero Or More Arrow,,,,,,,,,,,

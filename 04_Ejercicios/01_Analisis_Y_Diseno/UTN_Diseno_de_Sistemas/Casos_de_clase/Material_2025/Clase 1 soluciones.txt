@@ -1,0 +1,52 @@
+1. El total de un pedido no puede ser negativo
+
+context Pedido 
+    inv: self.total >= 0
+
+2. Un Item siempre debe tener una cantidad positiva
+
+context Item 
+    inv: self.cantidad > 0
+
+3. Para que un cliente sea frecuente, debe tener al menos 5 pedidos
+
+context Cliente 
+    inv: self.frecuente implies self.pedidos->size() >= 5
+
+4. El método total() puede ejecutarse solo si el estado del pedido es distinto de "Cancelado“
+
+context Pedido::total(): Real
+    pre: self.estado <> EstadoPedido::Cancelado
+
+
+5. Al crear un pedido, su estado inicial debe ser "Pendiente“
+
+context Pedido::construct()
+    post: self.estado = EstadoPedido::Pendiente
+
+6. Si el pedido tiene envío asociado, entonces debe tener estado diferente de "Pendiente“
+
+context Pedido 
+    inv: self.envio <> null implies self.estado <> EstadoPedido::Pendiente
+
+7. Subtotal del item se calcula automáticamente
+
+context Item::subtotal: Real 
+    derive: self.producto.unitario * self.cantidad
+
+8. Cada pedido debe tener al menos un ítem
+
+context Pedido 
+    inv: self.items->size() >= 1
+
+9. Si el estado del envío es "Entregado", el estado del pedido debe ser "Enviado“
+
+context Envio 
+    inv: self.estado = EstadoEnvio::Entregado implies self.pedido.estado = EstadoPedido::Enviado
+
+10. Al ejecutar altaEnvio, el envío debe pasar de estado null a un estado inicial
+
+context Pedido::altaEnvio()
+    pre: self.envio = null
+    post: self.envio.estado = EstadoEnvio::EnPreparacion
+

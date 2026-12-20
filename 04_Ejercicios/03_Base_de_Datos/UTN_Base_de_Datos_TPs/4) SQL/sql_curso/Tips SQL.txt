@@ -1,0 +1,2 @@
+Tips SQL
+-No se puede trabajar con condiciones en un WHERE que sean fruto de una función de agregación. Para ello se usa el HAVING

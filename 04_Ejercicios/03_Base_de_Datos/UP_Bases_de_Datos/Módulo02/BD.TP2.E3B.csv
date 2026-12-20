@@ -1,0 +1,12 @@
+Id,Name,Shape Library,Page ID,Contained By,Group,Line Source,Line Destination,Source Arrow,Destination Arrow,Text Area 1,Text Area 2,Text Area 3,Text Area 4,Text Area 5,Text Area 6,Text Area 7,Text Area 8,Text Area 9,Text Area 10,Text Area 11,Text Area 12,Text Area 13,Text Area 14,Text Area 15
+1,Page,,,,,,,,,Database ER Diagram,,,,,,,,,,,,,,
+2,Entity,Entity Relationship,1,,,,,,,Departamento,PK,ID_Departamento,,Descripción,FK,ID_Gerente,,,,,,,,
+3,Entity,Entity Relationship,1,,,,,,,Empleado,PK,ID_Empleado,FK,ID_Departamento,,Nombre,,Dirección,,Sueldo,,Fecha Ingreso,,
+4,Entity,Entity Relationship,1,,,,,,,Artículo,PK,Código,FK,ID_Departamento,,Nombre,,Descripción,,Tipo,,Stock,,Precio
+5,Entity,Entity Relationship,1,,,,,,,Fabricante,PK,CUIT,,Razón Social,,Teléfono,,Domicilio,,Email,,,,
+6,Entity,Entity Relationship,1,,,,,,,CompradoA,"PK,FK",CUIT_Fabricante,"PK,FK",Código_Articulo,,,,,,,,,,
+7,Line,,1,,,2,3,CFN ERD Exactly One Arrow,CFN ERD One Or More Arrow,Trabaja en,,,,,,,,,,,,,,
+8,Line,,1,,,2,4,CFN ERD Exactly One Arrow,CFN ERD Zero Or More Arrow,,,,,,,,,,,,,,,
+9,Line,,1,,,3,2,CFN ERD Exactly One Arrow,CFN ERD Zero Or One Arrow,Dirige,,,,,,,,,,,,,,
+10,Line,,1,,,4,6,CFN ERD Exactly One Arrow,CFN ERD Zero Or More Arrow,,,,,,,,,,,,,,,
+11,Line,,1,,,6,5,CFN ERD Zero Or More Arrow,CFN ERD Exactly One Arrow,,,,,,,,,,,,,,,

@@ -1,0 +1,5 @@
+-por más atributos que tenga del lado derecho de la relación, si tengo sólo 1 en la clave primaria, la relación no va a ser incompleta. 
+-En las dependencias parciales son aquellas incompletas.
+cuando una tabla tiene un tipo (ej: tipoLibro) se hace una tabla aparte. 
+se hace una tabla aparte también cuando varios datos dependen de 2 ids.
+Si tengo una relación muchos a muchos, tengo una clase asociativa, las claves que son primarias en las tablas originales van a ser primarias en esa tabla y en las tablas originales pasan a ser foráneas. 
