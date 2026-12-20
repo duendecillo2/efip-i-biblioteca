@@ -30,6 +30,18 @@ if [ "${#FUENTES[@]}" -eq 0 ]; then
     exit 1
 fi
 
-mkdir -p out
-javac -d out "${FUENTES[@]}"
-java -cp out "$CLASE" "$@"
+if command -v javac >/dev/null 2>&1; then
+    mkdir -p out
+    javac -d out "${FUENTES[@]}"
+    java -cp out "$CLASE" "$@"
+else
+    # Sin JDK (solo JRE): ejecutar en modo fuente con java <Archivo>.java
+    ARCHIVO="src/$CLASE.java"
+    if [ ! -f "$ARCHIVO" ]; then
+        echo "javac no está instalado y no existe $ARCHIVO para ejecutar en modo fuente."
+        echo "Usá: ./run.sh src/<Archivo>.java"
+        exit 1
+    fi
+    echo "(javac no instalado: ejecutando $ARCHIVO en modo fuente)" >&2
+    java "$ARCHIVO" "$@"
+fi

@@ -24,6 +24,8 @@ Proyecto mínimo para escribir clases, compilar y ejecutar con el JDK instalado.
 ./run.sh src/Main.java      # ejecuta el archivo directo, sin pasar por out/
 ```
 
+> **En esta máquina hay JRE pero no `javac`:** usá el modo archivo (`./run.sh Dia1.java` o `java Dia1.java`). Si llamás a `./run.sh` sin argumentos, ahora cae automáticamente a `java src/Main.java`.
+
 El script compila **todos** los `.java` de `src/` en el modo compilado y después corre la clase indicada.
 No hace falta compilar a mano, pero el equivalente es:
 
