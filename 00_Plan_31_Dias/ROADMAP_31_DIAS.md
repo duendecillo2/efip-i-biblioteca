@@ -2,7 +2,7 @@
 
 **Objetivo:** aprobar el EFIP I (escrito + oral). **Tiempo:** 31 días × 150 min = 77,5 h.
 **Orden:** (1) Java + POO + Algoritmos → (2) Base de Datos → (3) Análisis y Diseño → (4) Comunicaciones + SO de contingencia → (5) Simulacros.
-**Ubicación:** esta carpeta (`efip-1/06_Plan_31_Dias/`). Todas las rutas de abajo son relativas a `efip-1/`.
+**Ubicación:** esta carpeta (`efip-1/00_Plan_31_Dias/`). Todas las rutas de abajo son relativas a la raíz `efip-1/`.
 
 > Nota: aunque pediste ese orden, incluí 3 días de Comunicaciones y 1 de SO porque el programa oficial del EFIP tiene 4 módulos y el diagrama de red aparece en mesas reales. Si tu mesa confirmada no toma Comunicaciones, usá esos días para reforzar Análisis/Diseño.
 >
@@ -29,21 +29,21 @@
 
 ### Rutas base (leyenda)
 
-- `[M1]` = `EFIP 1/01_Programa_y_Guias_S21/EFIP_I_Materiales_y_Experiencia/02_Modulos_y_resumenes/EFIP_I_Modulo_1_Analisis_y_Diseno.pdf`
-- `[M2]` = `EFIP 1/01_Programa_y_Guias_S21/EFIP_I_Materiales_y_Experiencia/02_Modulos_y_resumenes/EFIP_I_Modulo_2_Java_POO_y_Algoritmos.pdf`
-- `[M3]` = `EFIP 1/01_Programa_y_Guias_S21/EFIP_I_Materiales_y_Experiencia/02_Modulos_y_resumenes/EFIP_I_Modulo_3_Base_de_Datos_y_SQL.pdf`
-- `[M4]` = `EFIP 1/01_Programa_y_Guias_S21/EFIP_I_Materiales_y_Experiencia/02_Modulos_y_resumenes/EFIP_I_Modulo_4_Comunicaciones_y_Redes.pdf`
-- `[GUIA]` = `EFIP 1/01_Programa_y_Guias_S21/EFIP1-guia-y-ejemplos.pdf`
-- `[NOTAS]` = `EFIP 1/01_Programa_y_Guias_S21/EFIP_I_Materiales_y_Experiencia/01_Programa_y_notas/Notas EFIP I-1.pdf`
-- `[POO]` = `EFIP 1/02_Canon_Siglo21/02_Programacion/poo-y-taller-alg-1/` (archivos **sin** sufijo `-1` = POO)
-- `[TALLER]` = `EFIP 1/02_Canon_Siglo21/02_Programacion/poo-y-taller-alg-1/` (archivos **con** sufijo `-1` = Taller de Algoritmos)
-- `[ADS]` = `EFIP 1/02_Canon_Siglo21/01_Analisis_y_Diseno/diseño-de-sistemas/`
-- `[BD]` = `EFIP 1/02_Canon_Siglo21/03_Base_de_Datos/base-de-datos/`
-- `[COM]` = `EFIP 1/02_Canon_Siglo21/04_Comunicaciones/comunicaciones/`
-- `[EJ]` = `EFIP 1/03_Ejercicios_EFIP_Analisis_Y_Diseno/`
-- `[OTROS]` = `EFIP 1/04_Ejercicios_Otros_Modulos/`
-- `[SO]` = `EFIP 1/05_Contingencia_SO/UP_Sistemas_Operativos_Seleccion/`
-- `[JAVA]` = `progreso/1-java/` (tu proyecto Java)
+- `[M1]` = `02_Material_Oficial/EFIP_I_Materiales_y_Experiencia/02_Modulos_y_resumenes/EFIP_I_Modulo_1_Analisis_y_Diseno.pdf`
+- `[M2]` = `02_Material_Oficial/EFIP_I_Materiales_y_Experiencia/02_Modulos_y_resumenes/EFIP_I_Modulo_2_Java_POO_y_Algoritmos.pdf`
+- `[M3]` = `02_Material_Oficial/EFIP_I_Materiales_y_Experiencia/02_Modulos_y_resumenes/EFIP_I_Modulo_3_Base_de_Datos_y_SQL.pdf`
+- `[M4]` = `02_Material_Oficial/EFIP_I_Materiales_y_Experiencia/02_Modulos_y_resumenes/EFIP_I_Modulo_4_Comunicaciones_y_Redes.pdf`
+- `[GUIA]` = `02_Material_Oficial/EFIP1-guia-y-ejemplos.pdf`
+- `[NOTAS]` = `02_Material_Oficial/EFIP_I_Materiales_y_Experiencia/01_Programa_y_notas/Notas EFIP I-1.pdf`
+- `[POO]` = `03_Canon_Siglo21/02_Programacion/poo-y-taller-alg-1/` (archivos **sin** sufijo `-1` = POO)
+- `[TALLER]` = `03_Canon_Siglo21/02_Programacion/poo-y-taller-alg-1/` (archivos **con** sufijo `-1` = Taller de Algoritmos)
+- `[ADS]` = `03_Canon_Siglo21/01_Analisis_y_Diseno/diseño-de-sistemas/`
+- `[BD]` = `03_Canon_Siglo21/03_Base_de_Datos/base-de-datos/`
+- `[COM]` = `03_Canon_Siglo21/04_Comunicaciones/comunicaciones/`
+- `[EJ]` = `04_Ejercicios/01_Analisis_Y_Diseno/`
+- `[OTROS]` = `04_Ejercicios/`
+- `[SO]` = `05_Contingencia_SO/UP_Sistemas_Operativos_Seleccion/`
+- `[JAVA]` = `06_Practica_Java/` (tu proyecto Java)
 
 **Regla de oro:** una sesión = un archivo elegido antes de empezar. No navegues el repo durante el estudio.
 
@@ -132,7 +132,7 @@
 **Qué se espera de mí:** identificar claves y restricciones; escribir 6 consultas de álgebra; explicar con ejemplo σ, π y ⋈.
 **Qué leer:** `[M3]` sección modelo relacional/álgebra; `[BD] modulos/m1l1.pdf` a `m1l4.pdf`; opcional `[BD] resumen-bd-parcial1.pdf`.
 **Video opcional (máx. 15′):** [EN] Decomplexify, “Database Keys Made Easy” (https://www.youtube.com/watch?v=8wUUMOKAK-c) o [ES] Denisse VM, “Álgebra Relacional. Operaciones con ejemplos” (https://www.youtube.com/watch?v=580_6ySKy4Q); [EN] Neso Academy, “Relational Algebra” (playlist: https://www.youtube.com/playlist?list=PLBlnK6fEyqRiXuITH4oB-wk2mjEADVHwU).
-**Qué ejercicios hacer:** 8 preguntas conceptuales; 6 expresiones de álgebra sobre el caso; 5 identificaciones de PK/FK; 3 ejercicios de `[OTROS]/.../UP_Bases_de_Datos/Práctica del Módulo 6` (si está disponible).
+**Qué ejercicios hacer:** 8 preguntas conceptuales; 6 expresiones de álgebra sobre el caso; 5 identificaciones de PK/FK; 3 ejercicios de `[OTROS]/03_Base_de_Datos/UP_Bases_de_Datos/Módulo06/TPMódulo6.pdf`.
 
 ### DÍA 11 — DER, cardinalidades y paso a tablas
 **Qué hacer (150′):** 15′ recall (álgebra y claves + error D-3). 35′ estudiar entidades, atributos, relaciones 1:1, 1:N, N:M, participación opcional/obligatoria y notación pata de gallo; reglas de transformación a tablas (FK en el lado muchos, tabla intermedia para N:M). 10′ pausa. 55′ práctica: dibujar el DER del caso (`Dispositivo 1:N Incidente`, etc.) con cardinalidades y pasarlo a tablas con PK/FK; hacer lo mismo con 2 casos de `[GUIA]` (ejercicios 1 y 2) tapando la solución. 25′ Feynman: “¿por qué la FK va en el lado muchos?”, “¿cuándo tabla intermedia?”, leer multiplicidades en voz alta; corregir. 10′ registro.
@@ -140,13 +140,13 @@
 **Qué se espera de mí:** DER en pata de gallo + tablas relacionales con PK/FK; leer una multiplicidad y explicar qué significa; justificar dónde va cada FK.
 **Qué leer:** `[M3]` sección DER; `[BD] modulos/Módulo 2 - Lectura 4.pdf` (DER); `[BD] modulos/Módulo 2 - Lectura 1.pdf` (análisis y diseño); `[GUIA]` secciones DER de los ejercicios.
 **Video opcional (máx. 20′):** [EN] Decomplexify, “Entity Relationship Diagrams” (https://www.youtube.com/watch?v=LowjDtiNlk4) o [ES] Pepe Lluyot, “Transformación de entidad-relación al Modelo Relacional” (https://www.youtube.com/watch?v=i5c6oREVRFo); [ES] Lucid Español, “ERD Tutorial” (https://www.youtube.com/watch?v=TKuxYHb-Hvc).
-**Qué ejercicios hacer:** DER + tablas del caso; 2 DER de la guía; 5 preguntas de cardinalidad; 1 ejercicio de `[OTROS]/.../UP_Bases_de_Datos/Módulo02` (Práctica del Módulo 2).
+**Qué ejercicios hacer:** DER + tablas del caso; 2 DER de la guía; 5 preguntas de cardinalidad; 1 ejercicio de `[OTROS]/03_Base_de_Datos/UP_Bases_de_Datos/Módulo02` (Práctica del Módulo 2).
 
 ### DÍA 12 — Normalización 1FN, 2FN, 3FN y anomalías
-**Qué hacer (150′):** 15′ recall (DER/PK/FK). 35′ estudiar dependencia funcional, 1FN (atómico, sin grupos repetidos), 2FN (sin dependencia parcial cuando la PK es compuesta), 3FN (sin dependencia transitiva) y anomalías de inserción/actualización/borrado. 10′ pausa. 55′ práctica: partir de una tabla plana de `Incidente` (con datos del dispositivo repetidos y varios incidentes en una fila) y normalizar paso a paso hasta 3FN; resolver 2 ejercicios de `[OTROS]/03_Base_de_Datos/UTN_Base_de_Datos_TPs/Ejercicios Normalización resueltos.docx` tapando la solución y 2 de `[OTROS]/.../UP_Bases_de_Datos/Módulo04/Práctica Normalización.pdf`. 25′ Feynman: explicar las 3 formas con el mismo ejemplo y por qué se elimina cada redundancia; corregir. 10′ registro.
+**Qué hacer (150′):** 15′ recall (DER/PK/FK). 35′ estudiar dependencia funcional, 1FN (atómico, sin grupos repetidos), 2FN (sin dependencia parcial cuando la PK es compuesta), 3FN (sin dependencia transitiva) y anomalías de inserción/actualización/borrado. 10′ pausa. 55′ práctica: partir de una tabla plana de `Incidente` (con datos del dispositivo repetidos y varios incidentes en una fila) y normalizar paso a paso hasta 3FN; resolver 2 ejercicios de `[OTROS]/03_Base_de_Datos/UTN_Base_de_Datos_TPs/3) normalización/Ejercicios Normalización resueltos.docx` tapando la solución y 2 de `[OTROS]/03_Base_de_Datos/UP_Bases_de_Datos/Módulo04/Práctica Normalización.pdf`. 25′ Feynman: explicar las 3 formas con el mismo ejemplo y por qué se elimina cada redundancia; corregir. 10′ registro.
 **Enfoque:** saber justificar cada descomposición, no solo nombrar 1FN/2FN/3FN.
 **Qué se espera de mí:** normalizar una tabla con ejemplos distintos; nombrar qué forma viola una tabla dada; explicar una anomalía concreta.
-**Qué leer:** `[M3]` sección normalización; `[BD] modulos/Módulo 2 - Lecturas 2 y 3`; opcional `[OTROS]/.../UTN_Base_de_Datos_TPs/Teoría Normalización` si necesitás.
+**Qué leer:** `[M3]` sección normalización; `[BD] modulos/Módulo 2 - Lecturas 2 y 3`; opcional `[OTROS]/03_Base_de_Datos/UTN_Base_de_Datos_TPs/3) normalización/BD clase 7 - Teoría Normalización.docx` si necesitás.
 **Video opcional (máx. 20′):** [EN] Decomplexify, “Learn Database Normalization - 1NF, 2NF, 3NF, 4NF, 5NF” (https://www.youtube.com/watch?v=GFQaEYEc8_8) o [ES] TodoCode, “NORMALIZACIÓN en BASES DE DATOS | MASTER CLASS” (https://www.youtube.com/watch?v=kvt2wE-q-yY); alternativa breve: [ES] Bluuweb (https://www.youtube.com/watch?v=D_Alt-GY-xo).
 **Qué ejercicios hacer:** 1 tabla plana normalizada propia (la del caso); 4 normalizaciones del repo; 5 preguntas “¿qué forma viola y por qué?”; 3 búsquedas de anomalía.
 
@@ -154,23 +154,23 @@
 **Qué hacer (150′):** 15′ recall (normalización). 35′ estudiar subconjuntos SQL (DDL/DML/DCL/TCL), sintaxis de `SELECT`, `DISTINCT`, `WHERE` (`IN`, `BETWEEN`, `LIKE`, `IS NULL`), `ORDER BY`, funciones `COUNT/SUM/AVG/MIN/MAX`, `GROUP BY`, `HAVING`. 10′ pausa. 55′ práctica: sobre el esquema del caso, escribir 12 consultas (incidentes pendientes ordenados, conteo por dispositivo, dispositivos con más de 2 incidentes, promedio de mediciones, filtros con `LIKE`/`IS NULL`, etc.). 25′ Feynman: orden lógico de una consulta y `WHERE` vs `HAVING`; autocorregir. 10′ registro.
 **Enfoque:** escribir SQL a mano con corrección sintáctica y entender qué fila entra en cada cláusula.
 **Qué se espera de mí:** 12 consultas correctas; explicar `COUNT(*)` vs `COUNT(columna)`, `WHERE` vs `HAVING` y por qué se ordena al final.
-**Qué leer:** `[M3]` sección SQL; `[BD] modulos/Módulo 3 - Lecturas 1 y 2`; `[BD] RES M3 Y M4 - BD1 - Resumen del Lenguaje SQL y sus Características.pdf` (parte SELECT); opcional `[OTROS]/.../UP_Bases_de_Datos/Módulo08/Lenguaje SQL.pdf`.
+**Qué leer:** `[M3]` sección SQL; `[BD] modulos/Módulo 3 - Lecturas 1 y 2`; `[BD] RES M3 Y M4 - BD1 - Resumen del Lenguaje SQL y sus Características.pdf` (parte SELECT); opcional `[OTROS]/03_Base_de_Datos/UP_Bases_de_Datos/Módulo08/Lenguaje SQL.pdf`.
 **Video opcional (máx. 15′):** [EN] Data with Baraa, “SQL Tutorial for Beginners” (https://www.youtube.com/watch?v=NTgejLheGeU, por tramos: SELECT/WHERE/GROUP BY/HAVING) o [ES] DataBoosters, “Curso de SQL Desde Cero 2026” (https://www.youtube.com/watch?v=bKtKHA-HbY4); curso base: [ES] TodoCode (https://www.youtube.com/watch?v=8N4M994IDt8) o [EN] freeCodeCamp (https://www.youtube.com/watch?v=HXV3zeQKqGY).
-**Qué ejercicios hacer:** 12 consultas sobre el caso; 6 predicciones de resultados; 4 consultas con error para corregir; `[OTROS]/.../UTN_Base_de_Datos_TPs/Practica2 SQL.sql` (seleccionar las de SELECT/WHERE/ORDER BY).
+**Qué ejercicios hacer:** 12 consultas sobre el caso; 6 predicciones de resultados; 4 consultas con error para corregir; `[OTROS]/03_Base_de_Datos/UTN_Base_de_Datos_TPs/4) SQL/Practica2 SQL.sql` (seleccionar las de SELECT/WHERE/ORDER BY).
 
 ### DÍA 14 — SQL II: JOINs, subconsultas y NULL
 **Qué hacer (150′):** 15′ recall (`GROUP BY`/`HAVING`/`ORDER BY` + error D-3). 35′ estudiar `INNER JOIN`, `LEFT JOIN`, self-join, varios joins; subconsultas escalares, `IN`, `EXISTS`, correlacionadas; `UNION`; efectos de `NULL` (`NOT IN`, `!=`). 10′ pausa. 55′ práctica: 10 consultas con JOIN/subconsultas (incidentes con ubicación del dispositivo; dispositivos sin incidentes con `LEFT JOIN ... IS NULL` y `NOT EXISTS`; operadores con cantidad de incidentes; un self-join; comparar `IN` vs `EXISTS`). 25′ Feynman: “INNER vs LEFT”, “JOIN vs subconsulta”, “cómo rompe NULL”; corregir. 10′ registro.
 **Enfoque:** combinar tablas sin duplicar ni perder filas; justificar la forma elegida.
 **Qué se espera de mí:** 10 consultas correctas; explicar en qué caso usar LEFT JOIN y en cuál EXISTS; predecir resultados con NULL.
-**Qué leer:** `[BD] RES M3 Y M4...pdf` (parte SQL completa); `[OTROS]/.../UP_Bases_de_Datos/Módulo09/Consultas y subconsultas.pdf`; `[BD] modulos/Módulo 3 - Lectura 1` como repaso.
+**Qué leer:** `[BD] RES M3 Y M4...pdf` (parte SQL completa); `[OTROS]/03_Base_de_Datos/UP_Bases_de_Datos/Módulo09/Consultas y subconsultas.pdf`; `[BD] modulos/Módulo 3 - Lectura 1` como repaso.
 **Video opcional (máx. 15′):** [EN] Data with Baraa, “SQL Subquery (Visually Explained)” (https://www.youtube.com/watch?v=tvBp81WVrCA, por tramos) o [EN] techTFQ, “SQL JOINS Tutorial - Part 1” (https://www.youtube.com/watch?v=0OQJDd3QqQM); [ES] Píldoras Informáticas, Curso SQL (videos 7–11) (https://www.youtube.com/playlist?list=PLU8oAlHdN5Bmx-LChV4K3MbHrpZKefNwn).
-**Qué ejercicios hacer:** 10 consultas del caso; `[OTROS]/.../UP_Bases_de_Datos/Módulo09/TPMódulo9` (seleccionadas); 6 predicciones; 4 consultas para corregir.
+**Qué ejercicios hacer:** 10 consultas del caso; `[OTROS]/03_Base_de_Datos/UP_Bases_de_Datos/Módulo09/TPMódulo9` (seleccionadas); 6 predicciones; 4 consultas para corregir.
 
 ### DÍA 15 — SQL III: DDL, DML, constraints y transacciones
 **Qué hacer (150′):** 15′ recall (JOINs/subconsultas). 35′ estudiar `CREATE TABLE` (tipos, `INT`, `VARCHAR`, `DATE`, `TIMESTAMP`, `DECIMAL`), PK, FK, `NOT NULL`, `UNIQUE`, `CHECK`, `DEFAULT`, `AUTO_INCREMENT`; `ALTER TABLE`, `DROP`, `TRUNCATE`; `INSERT`, `UPDATE`, `DELETE`; transacciones (ACID, `COMMIT`, `ROLLBACK`, `SAVEPOINT`); DCL (`GRANT`, `REVOKE`); concepto de índice. 10′ pausa. 55′ práctica: crear el script DDL completo del caso (4–5 tablas con FKs); escribir 10 DML; plantear 1 transacción; corregir 5 `CREATE` con errores; escribir 4 `GRANT`/`REVOKE`. 25′ Feynman: ACID y `DELETE` vs `TRUNCATE` vs `DROP`; corregir. 10′ registro.
 **Enfoque:** distinguir estructura (DDL) de datos (DML) y control (DCL/TCL); escribir DDL válido.
 **Qué se espera de mí:** script DDL del caso correcto; 10 sentencias DML; explicar ACID y diferencias entre las tres “eliminaciones”.
-**Qué leer:** `[M3]` sección SQL (DDL/DML); `[BD] modulos/Módulo 3 - Lecturas 2, 3 y 4`; `[OTROS]/.../UP_Bases_de_Datos/Módulo11 y Módulo12` (Definición de datos / DDL).
+**Qué leer:** `[M3]` sección SQL (DDL/DML); `[BD] modulos/Módulo 3 - Lecturas 2, 3 y 4`; `[OTROS]/03_Base_de_Datos/UP_Bases_de_Datos/Módulo11 y Módulo12` (Definición de datos / DDL).
 **Video opcional (máx. 15′):** [EN] Hussein Nasser, “ACID Transactions (Explained by Example)” (https://www.youtube.com/watch?v=pomxJOFVcQs, por tramos) o [ES] INFORMATICONFIG, “BEGIN TRANSACTION, COMMIT - ROLLBACK” (https://www.youtube.com/watch?v=m-VztZYm1jE); DCL: [EN] Neso Academy (https://www.youtube.com/watch?v=QBN8H9CfYzs) o [ES] Códigos de Programación MR (https://www.youtube.com/watch?v=rhBi2T9c_5U).
 **Qué ejercicios hacer:** DDL completo del caso; 10 DML; 5 correcciones de DDL; 10 preguntas conceptuales (ACID, PK/FK, índices).
 
@@ -187,7 +187,7 @@
 **Enfoque:** integrar todo el módulo bajo tiempo y justificar decisiones.
 **Qué se espera de mí:** resolver el caso en 60 min y defenderlo; puerta de BD superada.
 **Qué leer:** `[GUIA]` secciones DER de Ejercicios 2 y 3; `[BD] reguntas y Respuestas de Base de Datos I: Guía de Estudio.pdf` (preguntas seleccionadas); `[BD] parcial2/final.pdf` (formato).
-**Qué ejercicios hacer:** mini-simulacro; `[OTROS]/.../UP_Bases_de_Datos/ModeloFinalBD2022dicResuelto.pdf` (hacerlo antes de mirar la solución); rehacer los errores del bloque.
+**Qué ejercicios hacer:** mini-simulacro; `[OTROS]/03_Base_de_Datos/UP_Bases_de_Datos/ModeloFinalBD2022dicResuelto.pdf` (hacerlo antes de mirar la solución); rehacer los errores del bloque.
 
 ---
 
@@ -258,7 +258,7 @@
 ## BLOQUE 4 — Comunicaciones, SO y Simulacros (Días 26–31)
 
 ### DÍA 26 — Comunicaciones I: OSI/TCP-IP, dispositivos y transmisión
-**Qué hacer (150′):** 15′ recall (capas OSI si las viste alguna vez; si no, diagnóstico en blanco). 40′ estudiar OSI (7 capas), TCP/IP (4), encapsulación y unidades (bit/trama/paquete/segmento), dispositivos (hub, switch, router, AP, firewall, módem, gateway), topologías, medios, señales analógicas/digitales, ancho de banda/latencia/ruido/atenuación, multiplexación. 10′ pausa. 50′ práctica: dibujar una red chica y ubicar cada dispositivo y capa; tabla protocolo↔capa (HTTP, DNS, TLS, TCP, UDP, IP, ICMP, Ethernet, 802.11); 20 preguntas de `[OTROS]/.../UP_Introduccion_a_las_Comunicaciones/Resolución de parciales/Preguntas de parciales con respuestas actualizado.pdf` (seleccionadas). 25′ Feynman: “camino de un dato del sensor al servidor”, switch vs router; corregir. 10′ registro.
+**Qué hacer (150′):** 15′ recall (capas OSI si las viste alguna vez; si no, diagnóstico en blanco). 40′ estudiar OSI (7 capas), TCP/IP (4), encapsulación y unidades (bit/trama/paquete/segmento), dispositivos (hub, switch, router, AP, firewall, módem, gateway), topologías, medios, señales analógicas/digitales, ancho de banda/latencia/ruido/atenuación, multiplexación. 10′ pausa. 50′ práctica: dibujar una red chica y ubicar cada dispositivo y capa; tabla protocolo↔capa (HTTP, DNS, TLS, TCP, UDP, IP, ICMP, Ethernet, 802.11); 20 preguntas de `[OTROS]/04_Comunicaciones/UP_Introduccion_a_las_Comunicaciones/Resolución de parciales/Preguntas de parciales con respuestas actualizado.pdf` (seleccionadas). 25′ Feynman: “camino de un dato del sensor al servidor”, switch vs router; corregir. 10′ registro.
 **Enfoque:** capas, dispositivos y función; vocabulario para el diagrama de red.
 **Qué se espera de mí:** ubicar dispositivos y capas; explicar encapsulación; responder 20 preguntas básicas.
 **Qué leer:** `[M4]` guía aplicada “OSI, TCP/IP y encapsulación”; `[COM] parcial1/Módulo 1 - Lecturas 1 a 4`; `[COM] parcial1/Módulo 2 - Lecturas 1 a 3` (conceptos de señales/medios); `[COM] parcial1/Resumen-Parcial1.pdf` si necesitás.
@@ -266,10 +266,10 @@
 **Qué ejercicios hacer:** diagrama de red chico; tabla capas/dispositivos/protocolos; 20 preguntas de repaso; 5 preguntas de “qué dispositivo actúa”.
 
 ### DÍA 27 — Comunicaciones II: IPv4, subredes, VLAN, routing y TCP/UDP
-**Qué hacer (150′):** 15′ recall (capas/devices). 35′ estudiar IPv4 (32 bits, clases A–E, privadas 10/8, 172.16/12, 192.168/16), máscara/CIDR, red y broadcast, hosts usables (`2^h − 2`), gateway, AND bit a bit; VLAN (segmentación lógica, 802.1Q, 12 bits → VLAN 1–4094, access vs trunk, router-on-a-stick); DHCP/DNS/NAT; TCP vs UDP, puertos, handshake, control de flujo/congestión; enrutamiento (estático, RIP/OSPF/BGP). 10′ pausa. 60′ práctica: 20 ejercicios de subnetting (red, broadcast, primer/último host, cantidad de hosts/subredes; diseñar 3 VLAN para 50/20/10 hosts); después hacer `[OTROS]/.../UP_Introduccion_a_las_Comunicaciones/10 - Protocolos de enrutamiento II/Ejercicios para resolver de VLSM y CIDR.pdf` y comparar con `.../10 - Protocolos de enrutamiento II/Apunte_ Ejercicios VLSM y CIDR resueltos.pdf`; tabla VLAN del caso. 20′ Feynman: “¿por qué /26 da 62 hosts?”, “¿dónde se definen las VLAN?”, “¿local o gateway?”; corregir. 10′ registro.
+**Qué hacer (150′):** 15′ recall (capas/devices). 35′ estudiar IPv4 (32 bits, clases A–E, privadas 10/8, 172.16/12, 192.168/16), máscara/CIDR, red y broadcast, hosts usables (`2^h − 2`), gateway, AND bit a bit; VLAN (segmentación lógica, 802.1Q, 12 bits → VLAN 1–4094, access vs trunk, router-on-a-stick); DHCP/DNS/NAT; TCP vs UDP, puertos, handshake, control de flujo/congestión; enrutamiento (estático, RIP/OSPF/BGP). 10′ pausa. 60′ práctica: 20 ejercicios de subnetting (red, broadcast, primer/último host, cantidad de hosts/subredes; diseñar 3 VLAN para 50/20/10 hosts); después hacer `[OTROS]/04_Comunicaciones/UP_Introduccion_a_las_Comunicaciones/10 - Protocolos de enrutamiento II/Ejercicios para resolver de VLSM y CIDR.pdf` y comparar con `.../10 - Protocolos de enrutamiento II/Apunte_ Ejercicios VLSM y CIDR resueltos.pdf`; tabla VLAN del caso. 20′ Feynman: “¿por qué /26 da 62 hosts?”, “¿dónde se definen las VLAN?”, “¿local o gateway?”; corregir. 10′ registro.
 **Enfoque:** subnetting a mano y justificación de segmentación; es la parte más “calculable” de Comunicaciones.
 **Qué se espera de mí:** resolver 20 ejercicios de subredes sin ayuda; asignar direccionamiento a 2–3 VLAN; explicar TCP vs UDP y router vs switch.
-**Qué leer:** `[M4]` guía aplicada “IP, máscara, rutas y servicios” y “Segmentación y seguridad”; `[GUIA]` sección de red + tablas de subnetting; `[COM] parcial1/Módulo 1 - Lecturas 1 a 4` (repaso); opcional `[OTROS]/.../UP_Introduccion_a_las_Comunicaciones/08 - Capa de red de ethernet - Direccionamiento IP/0109_PPT_DireccionamientoIP_202Q_v1-0.pdf` y `.../08 - .../Ejercicios para resolver direccionamiento IP.pdf`.
+**Qué leer:** `[M4]` guía aplicada “IP, máscara, rutas y servicios” y “Segmentación y seguridad”; `[GUIA]` sección de red + tablas de subnetting; `[COM] parcial1/Módulo 1 - Lecturas 1 a 4` (repaso); opcional `[OTROS]/04_Comunicaciones/UP_Introduccion_a_las_Comunicaciones/08 - Capa de red de ethernet - Direccionamiento IP/0109_PPT_DireccionamientoIP_202Q_v1-0.pdf` y `.../08 - .../Ejercicios para resolver direccionamiento IP.pdf`.
 **Video opcional (máx. 15′):** subnetting: [EN] Practical Networking “Subnetting Mastery” (https://www.youtube.com/playlist?list=PLIFyRwBY_4bQUE4IB5c4VPRyDoLgOdExE) o [ES] AulaClic “Subredes y máscaras” (https://www.youtube.com/watch?v=nRjIwd9YAL8); VLAN: [EN] Professor Messer “VLANs and Trunking” (https://www.youtube.com/watch?v=ATbzbST_OIw) o [ES] AulaClic “VLANs” (https://www.youtube.com/watch?v=EID4JyA9ewc); TCP/UDP: [EN] PowerCert (https://www.youtube.com/watch?v=uwoD5YsGACg) o [ES] AulaClic “Protocolo TCP” (https://www.youtube.com/watch?v=0MlNpTgO97c).
 **Qué ejercicios hacer:** 20 ejercicios de subnetting (`Ejercicios para resolver direccionamiento IP.pdf` + `Ejercicios para resolver de VLSM y CIDR.pdf`); 1 diseño VLAN con tabla de direccionamiento; 10 preguntas cortas.
 

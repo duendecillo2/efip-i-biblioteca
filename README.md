@@ -1,76 +1,83 @@
-<div align="center">
-
-# Biblioteca EFIP I
-
-### Juan Martín Canguillén
+# EFIP I — Biblioteca y plan de estudio
 
 **Licenciatura en Informática · Universidad Siglo 21**
 
-<sub>Material de estudio para el Examen Final Integrador Presencial</sub>
-
-<img src="assets/watermark.svg" alt="Juan Martín Canguillén" width="100%">
-
-</div>
+Material completo para preparar el **Examen Final Integrador Presencial (EFIP I)**: biblioteca de teoría, plan de 31 días, material oficial, ejercicios y proyecto Java.
 
 ---
 
-Material de estudio para el **Examen Final Integrador Presencial (EFIP I)** de la Licenciatura en Informática de la Universidad Siglo 21.
+## Empezá por acá (3 pasos)
 
-Cuatro libros en Markdown, pensados para **Obsidian**, con teoría, método de examen, diagramas Mermaid, ejercicios con solución y anexos de repaso.
+1. **Leé el plan:** [`00_Plan_31_Dias/ROADMAP_31_DIAS.md`](00_Plan_31_Dias/ROADMAP_31_DIAS.md). Arrancá por el **Día 1** y seguí en orden.
+2. **Estudiá la teoría del día:** en [`01_Biblioteca/`](01_Biblioteca/README.md) (4 libros en Markdown + PDF) o en el material que indique cada día.
+3. **Practicá y registrá errores:** hacé los ejercicios del día y anotá cada fallo en [`00_Plan_31_Dias/REGISTRO_ERRORES.md`](00_Plan_31_Dias/REGISTRO_ERRORES.md).
 
-## Contenido
+> **Regla del EFIP:** se aprueba resolviendo un caso a mano y defendiéndolo. El plan está armado para producir, no para leer pasivamente.
+
+---
+
+## Mapa de carpetas
+
+| Carpeta | Qué es | ¿Cuándo usarla? |
+|---|---|---|
+| **`00_Plan_31_Dias/`** | Roadmap de 31 días × 2,5 h, videos EN/ES, registro de errores y plantilla Feynman | **Todos los días:** abrí el día que toca |
+| **`01_Biblioteca/`** | Los 4 libros de EFIP I (Markdown para Obsidian + PDF) y el método de estudio | Para estudiar la teoría por módulo |
+| **`02_Material_Oficial/`** | Programa oficial, guía con 4 ejercicios resueltos, módulos/resúmenes, notas y testimonios | Para definiciones de cátedra y formato del examen |
+| **`03_Canon_Siglo21/`** | Lecturas oficiales de las 5 materias | Cuando el plan pide la lectura oficial |
+| **`04_Ejercicios/`** | Práctica de otras universidades: Análisis y Diseño, Programación, Base de Datos y Comunicaciones | Para practicar casos y ejercicios |
+| **`05_Contingencia_SO/`** | Sistemas Operativos: planificación, memoria virtual, archivos | Solo para el kit de contingencia (Día 29) |
+| **`06_Practica_Java/`** | Proyecto Java para compilar y ejecutar tus ejercicios | Días 1–9 y práctica de código |
+| **`99_Archivo_Local/`** | Duplicados viejos y material pesado (no se usa para estudiar) | No hace falta abrirla |
+
+---
+
+## La biblioteca: 4 libros (`01_Biblioteca/`)
 
 | Libro | Módulo | Sub-ejes | Capítulos |
 |---|---|---|---|
-| `libro-1-programacion/` | 2 — Algoritmos y Desarrollo | 3.1–3.4 y 4.1–4.3 | 20 + 4 anexos |
-| `libro-2-base-de-datos/` | 3 — Base de Datos | 5.1–5.4 | 25 + 5 anexos |
-| `libro-3-analisis-y-diseno/` | 1 — Análisis y Diseño | 1.1, 1.2 y 2.1 | 17 + 5 anexos |
-| `libro-4-comunicaciones/` | 4 — Comunicaciones | 6.1–6.4 | 16 + 4 anexos |
+| [`libro-1-programacion/`](01_Biblioteca/libro-1-programacion/00_Inicio_Libro1.md) | 2 — Algoritmos y Desarrollo | 3.1–3.4 y 4.1–4.3 | 20 + anexos |
+| [`libro-2-base-de-datos/`](01_Biblioteca/libro-2-base-de-datos/00_Inicio_BD.md) | 3 — Base de Datos | 5.1–5.4 | 25 + anexos |
+| [`libro-3-analisis-y-diseno/`](01_Biblioteca/libro-3-analisis-y-diseno/00_Inicio_AD.md) | 1 — Análisis y Diseño | 1.1, 1.2 y 2.1 | 17 + anexos |
+| [`libro-4-comunicaciones/`](01_Biblioteca/libro-4-comunicaciones/00_Inicio_CM.md) | 4 — Comunicaciones | 6.1–6.4 | 16 + anexos |
 
-Cada libro sigue el orden de las **lecturas oficiales de Siglo 21** (canon). Los complementos de UTN, UP y UNLP están marcados como tales y no reemplazan la definición de cátedra.
-
-## Cómo usarlo
-
-1. Abrí esta carpeta como **bóveda de Obsidian**.
-2. Empezá por `00_Metodo.md` (método de estudio) y el índice del libro que corresponda.
-3. Los enlaces `[[...]]` funcionan entre todos los libros.
-4. Los diagramas se dibujan solos (Mermaid).
-
-También incluye:
-
-- `full-md/`: cada libro concatenado en **un solo Markdown**, para exportar a PDF desde Obsidian.
-- `pdf/`: los cuatro libros y el compendio, ya maquetados con portada e índice.
-
-Plan de estudio:
-
-- `efip-1/06_Plan_31_Dias/`: roadmap de 31 días × 2,5 h (`ROADMAP_31_DIAS.md`), videos por tema EN/ES (`VIDEOS_POR_TEMA.md`), registro de errores y plantilla Feynman. Ver [`efip-1/06_Plan_31_Dias/README.md`](efip-1/06_Plan_31_Dias/README.md).
-
-## Estructura
-
-```
-libro-1-programacion/
-  anexos/            A. Código · B. Oral · C. Errores · D. Complejidades y mapa
-libro-2-base-de-datos/
-libro-3-analisis-y-diseno/
-libro-4-comunicaciones/
-full-md/             Libro_1..4 + Biblioteca_EFIP_I_Completa
-pdf/                 Los mismos, en PDF
-```
-
-## Alcance
-
-- Cubre el **100 % del programa oficial** (102 ítems verificados).
-- Cada capítulo declara su sub-eje y, en los libros 1 y 2, la lectura oficial que lo respalda.
-- Los temas fuera del programa (transacciones, OCL/GoF) quedan en anexos marcados como opcionales.
-
-> Este repositorio contiene material de estudio propio. No incluye los PDF oficiales de la universidad ni bibliografía de terceros: solo referencias y resúmenes con fines educativos.
+- **Empezá por [`01_Biblioteca/00_Metodo.md`](01_Biblioteca/00_Metodo.md)** (método de estudio y de respuesta oral).
+- **En Obsidian:** abrí la carpeta `01_Biblioteca/` como bóveda; los enlaces `[[...]]` funcionan entre los 4 libros.
+- **PDF listos:** `01_Biblioteca/pdf/` (los 4 libros + el compendio completo).
+- **Markdown en un solo archivo:** `01_Biblioteca/full-md/`.
 
 ---
 
-<div align="center">
+## Ruta de estudio en 31 días
 
-**Juan Martín Canguillén** · © 2026
+| Días | Bloque | Qué se estudia |
+|---|---|---|
+| **1–9** | Java + POO + Algoritmos | Clases, encapsulamiento, herencia, abstractas/interfaces, polimorfismo, colecciones, excepciones, archivos, pilas, colas, listas, ordenamientos y Big-O |
+| **10–17** | Base de Datos | Modelo relacional, álgebra, DER, normalización, SQL (SELECT, JOIN, GROUP BY, DDL, DML), transacciones y SQL procedimental |
+| **18–25** | Análisis y Diseño | PUD, RF/RNF, casos de uso (`include`/`extend`), clases, secuencia, arquitectura, pruebas y casos integradores |
+| **26–29** | Comunicaciones + SO | OSI/TCP-IP, dispositivos, IPv4/subnetting, VLAN, routing, TCP/UDP, diagrama de red + kit de SO |
+| **30–31** | Simulacros | Simulacro completo cronometrado, corrección y repaso final |
 
-<sub>Documento de estudio personal. Prohibida su reproducción total o parcial sin autorización.</sub>
+**Cada día (150 min):** 15′ recall activo → 40′ estudio + ficha → 10′ pausa → 50′ práctica cronometrada → 25′ Feynman + autocorrección → 10′ registro de errores.
 
-</div>
+**Videos:** [`00_Plan_31_Dias/VIDEOS_POR_TEMA.md`](00_Plan_31_Dias/VIDEOS_POR_TEMA.md) (inglés y español, links verificados). Cada día del roadmap trae su "Video opcional".
+
+---
+
+## Archivos clave
+
+- [Plan día por día](00_Plan_31_Dias/ROADMAP_31_DIAS.md)
+- [Videos por tema (EN/ES)](00_Plan_31_Dias/VIDEOS_POR_TEMA.md)
+- [Registro de errores](00_Plan_31_Dias/REGISTRO_ERRORES.md)
+- [Plantilla Feynman](00_Plan_31_Dias/PLANTILLA_FEYNMAN.md)
+- [Método de estudio (libro)](01_Biblioteca/00_Metodo.md)
+- [Guía oficial con 4 ejercicios resueltos](02_Material_Oficial/EFIP1-guia-y-ejemplos.pdf)
+- [Programa oficial del EFIP I](02_Material_Oficial/programa-examen.pdf)
+- [Proyecto Java — cómo ejecutar](06_Practica_Java/README.md)
+
+---
+
+## Sobre este repositorio
+
+- Se versionan en GitHub: este `README.md`, `00_Plan_31_Dias/`, `01_Biblioteca/`, `02_Material_Oficial/` y `06_Practica_Java/` (código fuente).
+- Quedan **solo en local** (por tamaño, están en `.gitignore`): `03_Canon_Siglo21/`, `04_Ejercicios/`, `05_Contingencia_SO/` y `99_Archivo_Local/`. Igual se usan desde el plan con sus rutas normales.
+- El proyecto de libros original sigue disponible como biblioteca en [`01_Biblioteca/`](01_Biblioteca/README.md).

@@ -1,0 +1,8 @@
+# Material pesado de estudio: queda solo en local (no se sube a GitHub)
+/03_Canon_Siglo21/
+/04_Ejercicios/
+/05_Contingencia_SO/
+/99_Archivo_Local/
+
+# Compilados del proyecto Java
+/06_Practica_Java/out/
