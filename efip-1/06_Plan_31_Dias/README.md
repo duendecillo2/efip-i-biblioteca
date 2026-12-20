@@ -21,7 +21,7 @@ Orden: Java + POO + Algoritmos → Base de Datos → Análisis y Diseño → Com
 
 ## Notas
 
-- Las rutas `[M1]`–`[M4]`, `[GUIA]`, `[POO]`, `[TALLER]`, `[BD]`, `[COM]`, `[EJ]`, `[OTROS]`, `[SO]` y `[JAVA]` del roadmap refieren a la carpeta local `EFIP 1/` de estudio (material oficial de Siglo 21 + ejercicios de UTN, UP y UNLP).
+- Las rutas `[M1]`–`[M4]`, `[GUIA]`, `[POO]`, `[TALLER]`, `[BD]`, `[COM]`, `[EJ]`, `[OTROS]`, `[SO]` y `[JAVA]` del roadmap son relativas a `efip-1/` (el material oficial está en `EFIP 1/` y el proyecto Java en `progreso/1-java/`).
 - Bloque 1: días 1–9 · Bloque 2: días 10–17 · Bloque 3: días 18–25 · Bloque 4: días 26–29 · Simulacros: días 30–31.
 - Puertas de avance al final de los días 9, 17, 25, 28 y 30.
 - Si arrancás el 21/12/2026, el día 31 cae el 20/1/2027 y quedan 15 días de colchón hasta el examen.

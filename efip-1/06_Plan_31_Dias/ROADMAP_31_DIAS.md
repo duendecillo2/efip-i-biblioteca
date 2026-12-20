@@ -2,6 +2,7 @@
 
 **Objetivo:** aprobar el EFIP I (escrito + oral). **Tiempo:** 31 días × 150 min = 77,5 h.
 **Orden:** (1) Java + POO + Algoritmos → (2) Base de Datos → (3) Análisis y Diseño → (4) Comunicaciones + SO de contingencia → (5) Simulacros.
+**Ubicación:** esta carpeta (`efip-1/06_Plan_31_Dias/`). Todas las rutas de abajo son relativas a `efip-1/`.
 
 > Nota: aunque pediste ese orden, incluí 3 días de Comunicaciones y 1 de SO porque el programa oficial del EFIP tiene 4 módulos y el diagrama de red aparece en mesas reales. Si tu mesa confirmada no toma Comunicaciones, usá esos días para reforzar Análisis/Diseño.
 >
@@ -28,21 +29,21 @@
 
 ### Rutas base (leyenda)
 
-- `[M1]` = `01_Programa_y_Guias_S21/EFIP_I_Materiales_y_Experiencia/02_Modulos_y_resumenes/EFIP_I_Modulo_1_Analisis_y_Diseno.pdf`
-- `[M2]` = `.../EFIP_I_Modulo_2_Java_POO_y_Algoritmos.pdf`
-- `[M3]` = `.../EFIP_I_Modulo_3_Base_de_Datos_y_SQL.pdf`
-- `[M4]` = `.../EFIP_I_Modulo_4_Comunicaciones_y_Redes.pdf`
-- `[GUIA]` = `01_Programa_y_Guias_S21/EFIP1-guia-y-ejemplos.pdf`
-- `[NOTAS]` = `01_Programa_y_Guias_S21/EFIP_I_Materiales_y_Experiencia/01_Programa_y_notas/Notas EFIP I-1.pdf`
-- `[POO]` = `02_Canon_Siglo21/02_Programacion/poo-y-taller-alg-1/` (archivos **sin** sufijo `-1` = POO)
-- `[TALLER]` = `02_Canon_Siglo21/02_Programacion/poo-y-taller-alg-1/` (archivos **con** sufijo `-1` = Taller de Algoritmos)
-- `[ADS]` = `02_Canon_Siglo21/01_Analisis_y_Diseno/diseño-de-sistemas/`
-- `[BD]` = `02_Canon_Siglo21/03_Base_de_Datos/base-de-datos/`
-- `[COM]` = `02_Canon_Siglo21/04_Comunicaciones/comunicaciones/`
-- `[EJ]` = `03_Ejercicios_EFIP_Analisis_Y_Diseno/`
-- `[OTROS]` = `04_Ejercicios_Otros_Modulos/`
-- `[SO]` = `05_Contingencia_SO/UP_Sistemas_Operativos_Seleccion/`
-- `[JAVA]` = `../progreso/1-java/` (tu proyecto Java)
+- `[M1]` = `EFIP 1/01_Programa_y_Guias_S21/EFIP_I_Materiales_y_Experiencia/02_Modulos_y_resumenes/EFIP_I_Modulo_1_Analisis_y_Diseno.pdf`
+- `[M2]` = `EFIP 1/01_Programa_y_Guias_S21/EFIP_I_Materiales_y_Experiencia/02_Modulos_y_resumenes/EFIP_I_Modulo_2_Java_POO_y_Algoritmos.pdf`
+- `[M3]` = `EFIP 1/01_Programa_y_Guias_S21/EFIP_I_Materiales_y_Experiencia/02_Modulos_y_resumenes/EFIP_I_Modulo_3_Base_de_Datos_y_SQL.pdf`
+- `[M4]` = `EFIP 1/01_Programa_y_Guias_S21/EFIP_I_Materiales_y_Experiencia/02_Modulos_y_resumenes/EFIP_I_Modulo_4_Comunicaciones_y_Redes.pdf`
+- `[GUIA]` = `EFIP 1/01_Programa_y_Guias_S21/EFIP1-guia-y-ejemplos.pdf`
+- `[NOTAS]` = `EFIP 1/01_Programa_y_Guias_S21/EFIP_I_Materiales_y_Experiencia/01_Programa_y_notas/Notas EFIP I-1.pdf`
+- `[POO]` = `EFIP 1/02_Canon_Siglo21/02_Programacion/poo-y-taller-alg-1/` (archivos **sin** sufijo `-1` = POO)
+- `[TALLER]` = `EFIP 1/02_Canon_Siglo21/02_Programacion/poo-y-taller-alg-1/` (archivos **con** sufijo `-1` = Taller de Algoritmos)
+- `[ADS]` = `EFIP 1/02_Canon_Siglo21/01_Analisis_y_Diseno/diseño-de-sistemas/`
+- `[BD]` = `EFIP 1/02_Canon_Siglo21/03_Base_de_Datos/base-de-datos/`
+- `[COM]` = `EFIP 1/02_Canon_Siglo21/04_Comunicaciones/comunicaciones/`
+- `[EJ]` = `EFIP 1/03_Ejercicios_EFIP_Analisis_Y_Diseno/`
+- `[OTROS]` = `EFIP 1/04_Ejercicios_Otros_Modulos/`
+- `[SO]` = `EFIP 1/05_Contingencia_SO/UP_Sistemas_Operativos_Seleccion/`
+- `[JAVA]` = `progreso/1-java/` (tu proyecto Java)
 
 **Regla de oro:** una sesión = un archivo elegido antes de empezar. No navegues el repo durante el estudio.
 
